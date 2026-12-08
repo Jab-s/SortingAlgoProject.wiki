@@ -5,3 +5,5 @@ In this project I implemented four different sorting algorithms:
 * Selection sort 
 * Quick sort
 * Merge sort 
+
+I use a randomly generated array of 50000 numbers with the numbers ranging from 1 to 1,000,000.
